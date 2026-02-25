@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>calc project</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h3 class="s1">javascript calculator</h3>
+    <form class="s2">
+         Zahl 1: <input type="text"id="txt1"><br>
+            Zahl 2: <input type="text"id="txt2"><br>
+         Ergebnis: <input type= "text"id="result"disabled><br>
+                <input type="button" class="s3" value="+" onClick="adding()">
+                <input type="button" class="s4"value="-" onClick="subtract()">
+                <input type="button" class="s5" value="*" onClick="multiplay()">
+                <input type="button" class="s6" value="/" onClick="divid()">
+    </form>
+    <script>
+        function adding(){
+            var v1=parseInt(document.getElementById("txt1").value);
+            var v2=parseInt(document.getElementById("txt2").value);
+            document.getElementById("result").value=v1+v2;
+        }
+        function subtract(){
+            var v1=parseInt(document.getElementById("txt1").value);
+            var v2=parseInt(doument.getElementById("txt2").value);
+            document.getElementById("result").value=v1-v2;
+        }
+        function multiplay(){
+            var v1=parseInt(document.getElementById("txt1").value);
+            var v2=parseInt(document.getElementById("txt2").value);
+            document.getElementById("result").value=v1*v2;
+        }
+        function divid(){
+            var v1=parseInt(document.getElementById("txt1").value);
+            var v2=parseInt(document.getElementById("txt2").value);
+            document.getElementById("result").value=v1/v2; 
+        }
+    </script>
+</body>
+</html>

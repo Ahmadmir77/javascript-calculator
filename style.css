@@ -1,0 +1,34 @@
+body{
+    background-color:#0040ff;
+    width:300px;
+    height:325px;
+    margin-left:520px;
+    border-radius:20px;
+    margin-top:150px;
+    border:5px solid black;
+}
+.s1{
+    text-align:center;
+    font-size:25px;
+    font-family:tahoma;
+    padding-top:15px;
+}
+.s2{
+    text-align: center;
+    color:black;
+    font-size:23px;;
+    font-family:tahoma;
+    padding-top: 25px;
+}
+.s3{
+    color:red;
+}
+.s4{
+    color:red;
+}
+.s5{
+    color:red;
+}
+.s6{
+    color:red;
+}
